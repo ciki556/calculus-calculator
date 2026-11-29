@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found · Calculus Exam Calculator</title>
+<script>
+// GitHub Pages (and Netlify, Cloudflare Pages) show this page for any address inside the site that
+// doesn't exist, at any depth. Step up one folder at a time until the calculator's index.html answers:
+// /repo/a/b → /repo/a/ → /repo/. Only relative steps, so it works under any sub-path.
+(function () {
+  try {
+    var p = location.pathname;
+    if (p === '/' || p === '') return;
+    var up = p.charAt(p.length - 1) === '/' ? '../' : './';
+    location.replace(up + location.hash);
+  } catch (e) { /* the link below still works */ }
+})();
+</script>
+<style>
+  :root { --bg: #F4F6F9; --ink: #141923; --ink-2: #475063; --accent: #2246C9; color-scheme: light dark; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0D1117; --ink: #E6EBF3; --ink-2: #B2BBCA; --accent: #8EA7FF; } }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  main { max-width: 36rem; padding: 48px max(16px, env(safe-area-inset-left, 0px)); }
+  h1 { font-size: 1.5rem; margin: 0 0 8px; }
+  p { color: var(--ink-2); margin: 0; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Page not found</h1>
+  <p>Taking you to the calculator… If nothing happens, <a href="./">open the Calculus Exam Calculator</a>.</p>
+</main>
+</body>
+</html>
